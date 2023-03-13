@@ -1,4 +1,4 @@
-Please find below a list of front-end engineering principles, practices, patterns and technologies that I aim to support in the Time Tracker Demo app.
+Please find below a list of engineering principles, practices, patterns and technologies that I aim to support in the Time Tracker Demo app.
 
 ## Front-end technologies
 
