@@ -1,4 +1,4 @@
-Welcome to the Time Tracker Demo
+# Time Tracker Demo
 
 ## About
 
