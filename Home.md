@@ -30,6 +30,32 @@ All information and code regarding the Time Tracker Demo app is made available u
 
 [Click here for an extensive list](Supported-concepts-&-technologies).
 
+## Application requirements
+
+### User requirements
+- I want to register for an account with an email and password
+- I want to login
+- I want to reset my password when I forget it
+- I want to see an overview of projects I have access to
+- I want to create a new project
+- I want to edit an existing project
+- I want to remove an existing project
+- I want to register time on a project by specifying the description of work, time spent and the date of work
+
+### Software requirements
+
+
+
+
+### Business
+
+
+
+### Functional
+
+- I want to be able to
+
+
 
 ## Contact
 If you have any suggestions, questions or are interested in a potential collaboration, please get in touch through my contact details below.
