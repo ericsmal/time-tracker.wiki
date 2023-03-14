@@ -34,27 +34,31 @@ All information and code regarding the Time Tracker Demo app is made available u
 
 ### User requirements
 - I want to register for an account with an email and password
-- I want to login
+- I want to login with email and password
 - I want to reset my password when I forget it
+- I want to delete my account
 - I want to see an overview of projects I have access to
-- I want to create a new project
+- I want to create a new project with a name and hourly rate
 - I want to edit an existing project
 - I want to remove an existing project
+- I want to see a breakdown of time spent and money made per time unit on the project detail page
 - I want to register time on a project by specifying the description of work, time spent and the date of work
+- I want to edit time
+- I want to delete time
+- I want to see a dashboard with the highest earning project, the project taking the most time, and the most recent added project
 
 ### Software requirements
-
-
-
-
-### Business
-
-
-
-### Functional
-
-- I want to be able to
-
+- Functional
+  - Authentication API with login
+  - Account API with register, change email, change password, delete account
+  - Projects API with CRUD functionality on projects
+  - Time tracking API with CRUD functionality
+  - Reporting API that provides various project reports, such as highest earning projects, projects by time, project earnings by day, and such
+- Non-functional
+  - Secure credentials persistence
+  - Audit logging of all write requests
+  - Exceptions logged and an error log ID returned to the user
+  - Sub second page loads assuming a modern internet connection
 
 
 ## Contact
