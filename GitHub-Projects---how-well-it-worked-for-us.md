@@ -1,0 +1,19 @@
+Based on our experience with GitHub project management, it's handy to understand its advantages and shortcomings for decision making in the future. We'll cover a few topics in this article.
+
+> :construction: : This article is still under construction
+
+## Where did GitHub solve our project management requirements?
+- GitHub Issues and Projects are generally very easy to understand and provide enough basic features to register and track progress on tasks
+- GitHub's built in user management and access controls get your team organised quickly
+
+## Where did we have to manipulate GitHub to do what we need?
+- GitHub doesn't support tasks, so we're using issues to allow for some (automated) workflow for that
+- Because GitHub doesn't support general tasks on the project itself, we have to create some general repository that we basically only use for being able to create and track general issues (such as documentation tasks that are related to the project, not a specific repository). A bit too much overhead for something simple as general tasks.
+- Like the point above, we also needed a general repository to create a general wiki that spans the entire project
+
+## Where did GitHub fail to solve our requirements?
+
+## How do we feel it compares to other popular tooling on the market such as Jira, Trello, etc?
+- A bit more structured than Trello
+- A nice feeling of simplicity, where Jira can become a little daunting
+- Nicely documented, similar to the other popular tooling
