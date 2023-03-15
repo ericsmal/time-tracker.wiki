@@ -60,6 +60,9 @@ All information and code regarding the Time Tracker Demo app is made available u
   - Exceptions logged and an error log ID returned to the user
   - Sub second page loads assuming a modern internet connection
 
+## Way of working
+
+Please read our [Way of working guidelines](Way-of-working) to be able to contribute to the project
 
 ## Contact
 If you have any suggestions, questions or are interested in a potential collaboration, please get in touch through my contact details below.
