@@ -43,9 +43,26 @@ The project contains a few views:
 
 ## Prioritising tickets
 
-- In the Backlog view we can order our Backlog items by 
+- In the Backlog view we can order our backlog items by dragging them vertically. This helps us prepare tickets that are likely to be prioritised for picking up.
+- We try to have 1 or max 2 Todo ticket available at all time. We will monitor the Focus view daily and when we see 1 or 0 Todo tickets, we will decide which ticket from the Backlog has highest priority, complete its requirements and assign it the Todo status.
+- The priority on the Focus board is determined by the target date. We can modify that date to also create the right Focus view.
 
-- When there is only 1 item in the Todo column we decide which ticket from the Backlog has highest priority, complete its requirements and assign it the Todo status
+### Defining enough requirements
+When a ticket is assigned a Todo status, it should aim to have enough detailed requirements for the person picking up the ticket to complete it. That doesn't mean to say that the requirements can't change. Hindsight will happen, and that is perfectly fine.
 
+We generally want to have the following information defined in advance:
+- Business value: how does it help our target audience
+- User requirements: how do they need to use it
+- Software requirements: what is expected from the software in general terms (functionality, security, availability, performance, etc). We do not expect detailed software implementation plans. These can however be added to the ticket by the person picking it up, and this will help with the reviewing and testing as well.
+- A target delivery date
+- Any dependencies on other tickets
 
-## Prioritising
+## Delivering tickets
+
+- We expect actively worked on tickets to have the "In progress" status
+- Any communication on the ticket should generally go through comments on the ticket
+- A test plan should be made available on the ticket when ready to review and test
+- Valuable knowledge should be documented in the wiki, and made reference to from within the ticket
+- Only when all stakeholders have reviewed and tested the delivered enhancement and the accompanying documentation can the ticket be marked as Done
+- Code changes will be done in feature branches with PRs assigned to the ticket
+- Code changes will generally be accompanied by automated tests to help continuously establish the correct working of the software
