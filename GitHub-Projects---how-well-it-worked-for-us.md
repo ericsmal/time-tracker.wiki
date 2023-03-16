@@ -8,6 +8,7 @@ Based on our experience with GitHub project management, it's handy to understand
 - The Project views are a very neat and easy way of organising focus on the project
 - GitHub's built in user management and access controls get your team organised quickly
 - Github's wiki helps easily document information using the common Markdown language
+- Draft PRs are a great way to have code in progress linked to an issue from early on. Only available for GitHub organisation accounts.
 
 ## Where did we have to manipulate GitHub to do what we need?
 - GitHub doesn't support tasks, so we're using issues to allow for some (automated) workflow for that
