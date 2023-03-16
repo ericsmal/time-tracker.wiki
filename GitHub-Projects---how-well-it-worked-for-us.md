@@ -16,6 +16,7 @@ Based on our experience with GitHub project management, it's handy to understand
 - Like the point above, we also needed a general repository to create a general wiki that spans the entire project
 
 ## Where did GitHub fail to solve our requirements?
+- It would be nice to have some form of Epic that works across multiple repos. GitHub Milestones are unfortunately repository bound, so you can only create milestones per part of the app. This is undesirable for larger scale applications. It's on GitHub's roadmap marked as "Future", [see this issue](https://github.com/github/roadmap/issues/276).
 
 ## How do we feel it compares to other popular tooling on the market such as Jira, Trello, etc?
 - A bit more structured than Trello, yet still quite flexible to manipulate
