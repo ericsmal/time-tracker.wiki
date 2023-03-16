@@ -4,6 +4,7 @@ Based on our experience with GitHub project management, it's handy to understand
 
 ## Where did GitHub solve our project management requirements?
 - GitHub Issues and Projects are generally very easy to understand and provide enough basic features to register and track progress on tasks
+- Once you get used to the keyboard shortcuts it becomes quite speedy to use
 - The Project views are a very neat and easy way of organising focus on the project
 - GitHub's built in user management and access controls get your team organised quickly
 - Github's wiki helps easily document information using the common Markdown language
