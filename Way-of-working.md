@@ -1,4 +1,4 @@
-:warning: This article is required reading for anyone joining the team. It helps us have a clear common way of working.
+> :information_source: This article is required reading for anyone joining the team. It helps us have a clear common way of working.
 
 ## This is a living document
 
