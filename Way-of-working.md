@@ -27,7 +27,7 @@ We maintain 5 ticket statuses to distinguish in progress:
 
 The project contains a few views:
 
-- Backlog: a board of unprioritised tickets. We use a board because it allows us to drag the items vertically and create some form of backlog priority without having to manipulate some fields.
+- Backlog: a list of unprioritised tickets. We use a table view because it allows us to drag the items vertically and create some form of backlog priority without having to manipulate an additional field, such as a Priority field.
 - Focus: a list of prioritised tickets filtered by Todo, In progress and Track. The list is ordered by target date at the top.
 - Board: a visual view on where tickets are in the flow
 
