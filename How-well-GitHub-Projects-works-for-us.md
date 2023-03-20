@@ -1,7 +1,5 @@
 Based on our experience with GitHub project management, it's handy to understand its advantages and shortcomings for decision making in the future. We'll cover a few topics in this article.
 
-> :construction: : This article is still under construction
-
 ## Where did GitHub solve our project management requirements?
 - GitHub Issues and Projects are generally very easy to understand and provide enough basic features to register and track progress on tasks
 - Once you get used to the keyboard shortcuts it becomes quite speedy to use
