@@ -73,4 +73,5 @@ The following areas could help improve support for our way of working:
 
 - [GitHub milestones on project level](https://github.com/github/roadmap/issues/276), in the GitHub Roadmap "Future" column
 - [GitHub issues on project level](https://github.com/github/roadmap/issues/276), in the GitHub Roadmap "Future" column
-- [Draft Pull Requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests), available for GitHub organisation accounts such as GitHub Teams
+- [Draft Pull Requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests), available for GitHub organisation accounts
+- [GitHub task lists](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-tasklists), only available for GitHub organisation accounts
