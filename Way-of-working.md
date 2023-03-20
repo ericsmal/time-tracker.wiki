@@ -66,3 +66,11 @@ We generally want to have the following information defined in advance:
 - Only when all stakeholders have reviewed and tested the delivered enhancement and the accompanying documentation can the ticket be marked as Done
 - Code changes will be done in feature branches with PRs assigned to the ticket
 - Code changes will generally be accompanied by automated tests to help continuously establish the correct working of the software
+
+## To watch out for
+
+The following areas could help improve support for our way of working:
+
+- GitHub milestones on project level, in the GitHub Roadmap "Future" column
+- GitHub issues on project level, in the GitHub Roadmap "Future" column
+- Draft Pull Requests, available for GitHub organisation accounts such as GitHub Teams
