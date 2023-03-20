@@ -60,9 +60,10 @@ We generally want to have the following information defined in advance:
 ## Delivering tickets
 
 - We expect actively worked on tickets to have the "In progress" status
-- Any communication on the ticket should generally go through comments on the ticket
+- For tickets that require repository code changes we encourage an early PR in draft form so that we can easily track and discuss progress for that ticket
+- Any communication about the ticket should generally go through comments on the ticket
 - A test plan should be made available on the ticket when ready to review and test
-- Valuable knowledge should be documented in the wiki, and made reference to from within the ticket
+- Valuable knowledge coming from the ticket should be documented in the wiki, and made reference to from within the ticket
 - Only when all stakeholders have reviewed and tested the delivered enhancement and the accompanying documentation can the ticket be marked as Done
 - Code changes will be done in feature branches with PRs assigned to the ticket
 - Code changes will generally be accompanied by automated tests to help continuously establish the correct working of the software
