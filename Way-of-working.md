@@ -67,6 +67,14 @@ We generally want to have the following information defined in advance:
 - Code changes will be done in feature branches with PRs assigned to the ticket
 - Code changes will generally be accompanied by automated tests to help continuously establish the correct working of the software
 
+## Value and Work In Progress (WIP)
+
+We want to create value consistently. Value means delivering functionality to production.
+
+We strive to only have 1 ticket on the focus board. One being a ticket that is currently worked on.  and one being a ticket that can be worked on next.
+
+A ticket should realistically not take more than 2 days to complete, including release to production. If we cannot complete within 2 days we split it. We do this because
+
 ## Archiving
 
 When a completed ticket hasn't been updated for 4 weeks, we automatically archive it. 
