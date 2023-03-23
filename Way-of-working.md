@@ -80,7 +80,7 @@ A ticket should realistically not take more than 2 days to complete, including r
 
 When a completed ticket hasn't been updated for 4 weeks, we automatically archive it. 
 
-### Team value continuity
+## Team value continuity
 
 One of the traits (or at least goals) of software product teams is that they are highly valuable to business. Any disruption in its performance can have serious business and financial implications. The continuity of team performance therefore is something that should be one of the team's and management's main priorities.
 
