@@ -56,6 +56,8 @@ For our Continuous Integration process we use GitHub Actions.
 
 ### Feature Toggles
 
-To allow for continuous delivery of working but incomplete functionality we use Feature Toggles. Feature Toggles regulate which functionality is on or off, and therefore allows us to ship incomplete code and make it inoperational.
+We want to avoid long living feature branches. Sometimes we have valuable code that isn't complete yet, but is perfectly fine to be added to the main code base, as long as it is deactivated. This is where Feature Toggles come in. They allow us to turn features on and off, and therefore ship code that isn't complete yet.
+
+Within our project we use GitHub environment variables that toggle the feature. The variable will either have an "on" or "off" value. And this variable can be configured per environment.
 
 - [ ] TODO: Explain the specific Feature Toggle setup
