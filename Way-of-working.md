@@ -80,6 +80,17 @@ A ticket should realistically not take more than 2 days to complete, including r
 
 When a completed ticket hasn't been updated for 4 weeks, we automatically archive it. 
 
+### Team value continuity
+
+One of the traits (or at least goals) of software product teams is that they are highly valuable to business. Any disruption in its performance can have serious business and financial implications. The continuity of team performance therefore is something that should be one of the team's and management's main priorities.
+
+One of the major enemies of team performance is siloing, the habit of isolating, which leaves the team in a vulnerable position. An example of this is the coming and going of team members who during their time develop all sorts of valuable knowledge to help the team. If that knowledge is not shared in the collective, and the respective team members leaves, that knowledge is gone and the value is lost. From a return on investment as well as an onboarding cost perspective a terrible outcome.
+
+We therefore adhere a few principles and practices, to make sure team value is always at a high level:
+- We work on tasks with the whole team, one at a time ([mob programming](https://www.youtube.com/watch?v=SHOVVnRB4h0))
+- Tasks are not done until essential knowledge is documented
+- We always write tests for what we deliver
+
 ## To watch out for
 
 The following areas could help improve support for our way of working:
