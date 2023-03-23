@@ -53,3 +53,9 @@ For our Continuous Integration process we use GitHub Actions.
 
 - [ ] TODO: Explain the specific GitHub Actions workflows / policies that we are applying.
 
+
+### Feature Toggles
+
+To allow for continuous delivery of working but incomplete functionality we use Feature Toggles. Feature Toggles regulate which functionality is on or off, and therefore allows us to ship incomplete code and make it inoperational.
+
+- [ ] TODO: Explain the specific Feature Toggle setup
