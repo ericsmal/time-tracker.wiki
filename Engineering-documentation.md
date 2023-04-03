@@ -37,10 +37,23 @@ We want to have a simple development cycle that still allows for sufficient qual
 
 More information on trunk based development can be found here: https://trunkbaseddevelopment.com
 
-One of the practices every engineer has to ingrain into their habits is to run all tests prior to committing code. The simplified TBD branching strategy relies heavily on the quality of delivered code. Committed code should be shippable at all times.
+There are 2 explicit practices within Trunk Based Development that we all have to apply:
 
-Documentation on achieving this in our IDEs:
+#### Running tests before committing
+
+Every engineer has to ingrain into their habits to run all tests prior to committing code. The simplified TBD branching strategy relies heavily on the quality of delivered code directly to the trunk. When committed, the continuous integration process will run and report any failings, but we want to be ahead of this as much as possible and have a trunk branch that is shippable at all times.
+
+Our IDEs can help with running all tests on commit:
 - [Webstorm](https://www.jetbrains.com/help/webstorm/performing-tests.html#run-tests-before-commit)
+
+
+#### Feature Toggles
+
+We want to avoid long living feature branches. Sometimes we have valuable code that isn't complete yet, but is perfectly fine to be added to the main code base, as long as it is deactivated. This is where Feature Toggles come in. They allow us to turn features on and off, and therefore ship code that isn't complete yet.
+
+Within our project we use GitHub environment variables that toggle the feature. The variable will either have an "on" or "off" value. And this variable can be configured per environment.
+
+- [ ] TODO: Explain the specific Feature Toggle setup
 
 
 ### Continuous Integration (CI)
@@ -52,12 +65,3 @@ Any errors arising from the CI process should be immediately given priority and 
 For our Continuous Integration process we use GitHub Actions.
 
 - [ ] TODO: Explain the specific GitHub Actions workflows / policies that we are applying.
-
-
-### Feature Toggles
-
-We want to avoid long living feature branches. Sometimes we have valuable code that isn't complete yet, but is perfectly fine to be added to the main code base, as long as it is deactivated. This is where Feature Toggles come in. They allow us to turn features on and off, and therefore ship code that isn't complete yet.
-
-Within our project we use GitHub environment variables that toggle the feature. The variable will either have an "on" or "off" value. And this variable can be configured per environment.
-
-- [ ] TODO: Explain the specific Feature Toggle setup
