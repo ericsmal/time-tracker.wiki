@@ -65,3 +65,14 @@ Any errors arising from the CI process should be immediately given priority and 
 For our Continuous Integration process we use GitHub Actions.
 
 - [ ] TODO: Explain the specific GitHub Actions workflows / policies that we are applying.
+
+
+### Releasing
+
+Our trunk branch should always be in a releasable state. And releasing should be a matter of timing, not a process of freezing, stabilising and maturing so that you can release. When we release we tag the release with a version number according to [semantic versioning](https://semver.org).
+
+We maintain a CHANGELOG.md with every software change that's worth mentioning since the last release.
+
+We maintain a configuration file that contains the versions per deploy environment that may be released.
+
+- [ ] TODO: Explain the specific release procedure, including tagging, config file, etc
