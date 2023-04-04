@@ -56,6 +56,24 @@ Within our project we use GitHub environment variables that toggle the feature. 
 - [ ] TODO: Explain the specific Feature Toggle setup
 
 
+### Mob programming
+
+We want to be able to deliver quality software at a consistently high velocity. We believe that the practice of [mob programming](https://www.youtube.com/watch?v=SHOVVnRB4h0) is essential in achieving this. Please find our considerations below for choosing this way of collaborating:
+
+- We believe that individuals roughly spend the same amount of total time on one task each as a team would do on all those tasks in sequence. This is due to the time that is needed on brainstorming, coaching, reviewing and sharing, which is included in the team activity by default.
+- In addition to the point above: when multiple people perform various tasks there will be quite a bit of work in progress (WIP), which by definition means the team will be context switching. Context switching can be draining! (How do you honestly feel when you're heavily focused on your task and someone requests your help on a completely different ticket?) By always working together on a single task at a time we save energy across the team.
+- Every developer wants to learn and grow. By always working together we continuously learn from one another and raise our standards.
+- By performing tasks together we increase knowledge redundancy. This helps the team to remain performent even when team members are missing.
+- An aligned team works faster because there is limited discussion about how code should be written. Working together increases uniformity, which helps with readability and maintainability of code after it was created.
+- When working as a team we enhance all of our collaboration and communication skills. We are forced to, even if it's just to make the driver / navigator practice work. The benefits go much further though. By being great communicators we help our team become a safe, balanced, pleasant environment to work in. And we can all develop manager and leadership qualities that help our team move forward and communicate effectively with outside stakeholders.
+- Working as a team we are encouraged to align with company goals as a team. Less room for individual interpretation and striving after side goals.
+- By only being able to work on one task at a time, we have to prioritise effectively.
+- We reduce our work in progress to 1, effectively applying single piece flow, a concept originating from Toyota in its efforts to create a lean production process. Single piece flow reduces waste and risk and increases agility, speed and focus.
+  - Example: we reduce wasted time on merge conflicts as we are only dealing with one set of changes at a time
+  - Example: we can quickly shift to another task when the task in progress is finished
+  - Example: we avoid throwing away large amounts of work when we find out at the end that our assumptions were wrong
+
+
 ### Continuous Integration (CI)
 
 When we commit code to our main branches, we want to be sure our software passes all tests. This level of confidence is vital to keep our delivery speed up and limit the amount of process we need for quality assurance. For this we apply the concept of Continuous Integration in which we automate the build and test routines when pushes are made to our code repositories and get feedback on its performance.
