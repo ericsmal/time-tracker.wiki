@@ -60,8 +60,11 @@ Within our project we use GitHub environment variables that toggle the feature. 
 
 We want to be able to deliver quality software at a consistently high velocity. We believe that the practice of [mob programming](https://www.youtube.com/watch?v=SHOVVnRB4h0) is essential in achieving this. Please find our considerations below for choosing this way of collaborating:
 
-- We believe that individuals roughly spend the same amount of total time on one task each as a team would do on all those tasks in sequence. This is due to the time that is needed on brainstorming, coaching, reviewing and sharing, which is included in the team activity by default.
+- We believe that individuals roughly spend the same amount of total time on one task each as a team would do on all those tasks in sequence. This is due to the time that is needed between individuals on brainstorming, coaching, reviewing and sharing, which is included in the team activity by default.
 - In addition to the point above: when multiple people perform various tasks there will be quite a bit of work in progress (WIP), which by definition means the team will be context switching. Context switching can be draining! (How do you honestly feel when you're heavily focused on your task and someone requests your help on a completely different ticket?) By always working together on a single task at a time we save energy across the team.
+- Some would argue that software engineering consists of 10% typing and 90% thinking. And we usually desire validation from others about our thinking before we proceed, bouncing ideas of one another. It's therefore natural to have more than 1 person involved in the thinking phase. Actually the more the merrier. And we believe this greatly accelerates the thinking phase, significantly reducing total time needed on tasks.
+- We want to consistently deliver high quality software. When we work as a team we can be assured that the best idea is always presented. This could come from the most experienced person for a particular domain, but it could also be a fresh new idea coming from a junior member.
+- Working as a team allows for team members to switch on and off. We cannot always contribute from our experience, and that's OK. We can then leave it to others. In that space maybe you'll just lean back and learn, or maybe you'll take a short break. The point being, we have better options of managing our energy through out the day.
 - Every developer wants to learn and grow. By always working together we continuously learn from one another and raise our standards.
 - By performing tasks together we increase knowledge redundancy. This helps the team to remain performent even when team members are missing.
 - An aligned team works faster because there is limited discussion about how code should be written. Working together increases uniformity, which helps with readability and maintainability of code after it was created.
@@ -72,7 +75,7 @@ We want to be able to deliver quality software at a consistently high velocity. 
   - Example: we reduce wasted time on merge conflicts as we are only dealing with one set of changes at a time
   - Example: we can quickly shift to another task when the task in progress is finished
   - Example: we avoid throwing away large amounts of work when we find out at the end that our assumptions were wrong
-
+- We want to be able to integrate new developers into our team as smoothly as possible. By letting them fully join the team from minute one they quickly learn the ropes, get to interact with everybody to understand team vision and way of working and become productive instantly, because everybody can contribute in some way from their experience.
 
 ### Continuous Integration (CI)
 
